@@ -9,7 +9,7 @@ Here is a [list of boxes](wiki/Plugin-Status#box-support)
 
 # Mutate -- Work in Progress
 
-You can convert vagrant boxes which is for virtualbox or/and other providers.
+You can convert vagrant boxes which is for Virtualbox or/and other providers.
 There are several limitation for it.
 
 
