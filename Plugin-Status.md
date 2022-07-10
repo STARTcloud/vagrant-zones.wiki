@@ -24,13 +24,13 @@ Collecting status of boxes from [Vagrant Cloud](https://app.vagrantup.com/)
 
 ### Development Status
 ## Linting
-[![Ruby-lint](STARTcloud/vagrant-zones/actions/workflows/ruby-lint.yml/badge.svg)](STARTcloud/vagrant-zones/actions/workflows/ruby-lint.yml)
+[![Ruby-lint](actions/workflows/ruby-lint.yml/badge.svg)](actions/workflows/ruby-lint.yml)
 
 ## Build and Publishing
-[![Ruby Gem publish](STARTcloud/vagrant-zones/actions/workflows/gem-push.yml/badge.svg)](STARTcloud/vagrant-zones/actions/workflows/gem-push.yml)
+[![Ruby Gem publish](actions/workflows/gem-push.yml/badge.svg)](actions/workflows/gem-push.yml)
 
 ## Security
-[![CodeQL](STARTcloud/vagrant-zones/actions/workflows/codeql-analysis.yml/badge.svg)](STARTcloud/vagrant-zones/actions/workflows/codeql-analysis.yml)
+[![CodeQL](actions/workflows/codeql-analysis.yml/badge.svg)](actions/workflows/codeql-analysis.yml)
 
 ### Functions
 | Function                    | Status
