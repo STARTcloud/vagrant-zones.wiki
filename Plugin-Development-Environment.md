@@ -26,7 +26,7 @@ pfexec pkg install ooce/library/libarchive  system/bhyve  driver/virtualization/
 ```
     pfexec gem install bundler
     pfexec chown user /rpool/vagrant-zones
-    git clone https://github.com/Makr91/vagrant-zones.git /rpool/vagrant-zones
+    git clone https://github.com/StartCloud/vagrant-zones.git /rpool/vagrant-zones
     cd vagrant-zones
     bundle config set --local path 'vendor/bundle'
     MAKE=gmake bundle install
